@@ -1,0 +1,13 @@
+_G.Settings = {
+    ["Config_Name"] = "Dragon_V4",
+    ["Menu_Design"] = "Dragon_V4",
+    ["Toggle_Menu"] = true,
+    ["Show_FPS"] = true,
+    ["Fast_Attack"] = true,
+    ["Kaitun"] = {["Enable"] = true, ["Max_Level"] = true},
+    ["Melee"] = {["Get_All"] = true, ["Godhuman"] = true, ["Mastery"] = 600},
+    ["Sword"] = {["Get_All"] = true, ["CDK"] = true, ["Anchor"] = true, ["Mastery"] = 500},
+    ["Race"] = {["Cycle_7_Races"] = true, ["V3"] = true, ["Lever"] = true},
+    ["Fruit"] = {["Collect"] = true, ["Store"] = true, ["Random"] = true},
+    ["Misc"] = {["Elite_Hunter"] = true, ["Haki_Color"] = true}
+}
